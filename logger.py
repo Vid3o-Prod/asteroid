@@ -2,6 +2,7 @@ import inspect
 import json
 import math
 from datetime import datetime
+from constants import SCREEN_HEIGHT, SCREEN_WIDTH
 
 __all__ = ["log_state", "log_event"]
 
@@ -39,7 +40,7 @@ def log_state():
 
     local_vars = frame_back.f_locals.copy()
 
-    screen_size = []
+    screen_size = [SCREEN_HEIGHT, SCREEN_WIDTH]
     game_state = {}
 
     for key, value in local_vars.items():
